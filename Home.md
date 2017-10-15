@@ -14,9 +14,9 @@ More complicated features can be added to Bahasa, a fork of Flash.
 
 # UI
 
-+Choose set: lesson, category, manual
-+Check box list, sort, filter
-+Review set
-+Algorithm: Sequential, random, shuffle, progressive
-+Direction: Native, Foreign, Translit, Audio, etc.
-+Store: name and code for language names, TH Thai, EN English 
+* Choose set: lesson, category, manual
+* Check box list, sort, filter
+* Review set
+* Algorithm: Sequential, random, shuffle, progressive
+* Direction: Native, Foreign, Translit, Audio, etc.
+* Store: name and code for language names, TH Thai, EN English 
