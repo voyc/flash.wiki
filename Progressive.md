@@ -5,3 +5,9 @@ Four stacks.
 * working
 * review
 * mastered
+
+Other modes of operation are
+* sequential
+* reverse
+* random 
+* shuffle
