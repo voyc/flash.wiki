@@ -12,3 +12,11 @@ More complicated features can be added to Bahasa, a fork of Flash.
 
 [Modules](https://drive.google.com/open?id=1e3WufC2be5yFsj7A8wjmpHR79KxTX9aPni-KU1WG2F4)
 
+# UI
+
++Choose set: lesson, category, manual
++Check box list, sort, filter
++Review set
++Algorithm: Sequential, random, shuffle, progressive
++Direction: Native, Foreign, Translit, Audio, etc.
++Store: name and code for language names, TH Thai, EN English 
