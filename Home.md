@@ -14,6 +14,8 @@ More complicated features can be added to Bahasa, a fork of Flash.
 
 [[Auto-Score]]
 
+[[AI Parameter Optimization]]
+
 # UI
 
 * Choose set: lesson, category, manual
