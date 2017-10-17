@@ -12,3 +12,18 @@ We should also introduce parameters describing the human.
 
 Set up a meta-learning AI who repetitively sets up decks and parameter sets and runs autoplay, saving the result of each run, gradually improving the parameter set.
 
+class Train 
+set parameters
+run with autoplay
+record result: number of attempts to master all cards
+loop
+  adjust parameters
+  run with autoplay, max 10000 runaway escape
+  record result
+
+adjust parameters
+a weight multiplied times each parameter
+vary the weight up, see the effect on result
+vary the weight down, see the effect on result
+
+
