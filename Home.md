@@ -12,6 +12,8 @@ More complicated features can be added to Bahasa, a fork of Flash.
 
 [Modules](https://drive.google.com/open?id=1e3WufC2be5yFsj7A8wjmpHR79KxTX9aPni-KU1WG2F4)
 
+[[Auto-Score]]
+
 # UI
 
 * Choose set: lesson, category, manual
