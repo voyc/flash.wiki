@@ -16,6 +16,8 @@ More complicated features can be added to Bahasa, a fork of Flash.
 
 [[AI Parameter Optimization]]
 
+[[Game Theory]]
+
 # UI
 
 * Choose set: lesson, category, manual
