@@ -9,11 +9,11 @@ the master object
 one singleton object  
 
 # Program
-represents the deck of flash cards
+represents the deck of flash cards  
 one singleton object  
 
 # Coach
-represents the Agent presenting the cards
+represents the Agent presenting the cards  
 one singleton object  
 
 # Desk
@@ -25,5 +25,5 @@ represents a stack of cards
 one object per stack  
 
 # Card
-represents a card
-one object per card
+represents a card  
+one object per card  
