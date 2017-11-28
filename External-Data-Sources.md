@@ -1,16 +1,16 @@
 External data comes in from these sources:
 
-  1. onScriptLoaded(subject data) - from pages/*.js
+1. onScriptLoaded(subject data) - from pages/*.js
     * flash.js switches the page and then passes data to Program object
 
-  1. onLoadData(data) - from an external windows such as Sanskrit Keyboard
+2. onLoadData(data) - from an external windows such as Sanskrit Keyboard
     * postMessage: window.addEventListener("message", function(e) {
     * flash.js reads the data to generate a new page and then passes data to Program object
 
-  1. from getCards data service
+2. from getCards data service
     * directly handled by Program object
 
-  1. from localStorage
+4. from localStorage
     * onstartup
     * when previous session is stored in localStorage
 
